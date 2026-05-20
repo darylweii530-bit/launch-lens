@@ -1,0 +1,8 @@
+{
+  "initial_ok": true,
+  "initial_score": 100,
+  "final_ok": true,
+  "final_score": 100,
+  "patch_rounds": [],
+  "qa_control": "reviewer_proposes_safe_patches_developer_retests_before_publish"
+}

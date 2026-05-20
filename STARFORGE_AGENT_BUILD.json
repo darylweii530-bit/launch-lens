@@ -1,0 +1,16 @@
+{
+  "source": "ai",
+  "fallback_reason": "",
+  "developer_control": "ai_proposes_files_runtime_validates_paths_and_review_gates",
+  "limits": {
+    "max_files": 24,
+    "max_file_chars": 40000,
+    "required_files": [
+      "README.md",
+      "README.zh-CN.md",
+      "LICENSE",
+      "pyproject.toml",
+      "tests/test_smoke.py"
+    ]
+  }
+}
